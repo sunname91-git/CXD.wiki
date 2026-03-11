@@ -7,7 +7,7 @@ iqn.yyyy-mm.ru.openyard:unique_name
 * •	имя домена в обратном порядке (ru.openyard)
 * •	необязательное ":", служащее префиксом для имени хранилища, указанного блоком присвоения имен
 * •	общая длина строки - не более 128 символов
-## 2. Символы ASCII ([RFC3722](https://www.rfc-editor.org/rfc/rfc3722):
+## 2. Символы ASCII ([RFC3722](https://www.rfc-editor.org/rfc/rfc3722)):
 *    -  ASCII dash character ('-' = U+002d)
 *    -  ASCII dot character ('.' = U+002e)
 *    -  ASCII colon character (':' = U+003a)
